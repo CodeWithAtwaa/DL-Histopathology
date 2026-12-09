@@ -1,5 +1,17 @@
 # Generalized Deep Learning for Histopathology Image Classification Using Supervised Contrastive Learning
 
+## Team Members
+
+| Name | Section |
+| --- | --- |
+| محمد تامر عطوه السيد | 3 |
+| محمد ايهاب عبدالعزيز ابو ورده | 3 |
+| محمد جمال السيد علي | 3 |
+| محمد سامي فكري | 4 |
+| احمد اسامه سعيد | 1 |
+
+## Paper & Journal Metadata
+
 | Field | Value |
 | --- | --- |
 | **Title of the paper** | Generalized deep learning for histopathology image classification using supervised contrastive learning |
@@ -10,8 +22,8 @@
 | **Paper accuracy (MHIST, 2-class)** | 90.257% ± 0.919% (5-fold CV) |
 | **Paper accuracy (EBHI, 5-class)** | 91.930% ± 0.828% (5-fold CV) |
 | **Paper accuracy (all datasets)** | 78.938% (BRACS 7-class) to 99.916% (In-House 2-class) |
-| **Paper link** | [ScienceDirect Article Page](https://www.sciencedirect.com/science/article/pii/S2090123224005320 "Generalized deep learning for histopathology image classification using supervised contrastive learning ScienceDirect") |
-| **SJR link** | [SCImago Journal Profile](https://www.scimagojr.com "SCImago Journal and Country Rank") |
+| **Paper link** | [ScienceDirect Article Page](https://sciencedirect.com) |
+| **SJR link** | [SCImago Journal Profile](https://scimagojr.com) |
 
 ## Performance Comparison
 
