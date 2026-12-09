@@ -63,7 +63,13 @@
 
 ### Training Summary (LC25000)
 
-* **Best Epoch:** 10
-* **Best Validation Loss:** 0.0534
-* **Best Validation Accuracy:** 98.12% (0.9812)
-* **Test Accuracy:** 96.38% (0.9638)
+- **Best Epoch:** 10
+- **Best Validation Loss:** 0.0534
+- **Best Validation Accuracy:** 98.12% (0.9812)
+- **Test Accuracy:** 96.38% (0.9638)
+
+![Chart](/chart.png)
+
+![Confusion matrix](/Confusionmatrix.png)
+
+![Accurcy](/Accurcy.png)
