@@ -25,6 +25,34 @@
 | **Paper link** | [ScienceDirect Article Page](https://sciencedirect.com) |
 | **SJR link** | [SCImago Journal Profile](https://scimagojr.com) |
 
+**LC25000 = Lung and Colon Cancer Histopathological Image Dataset**
+
+- Total images: 25,000
+- Image resolution: 768 × 768
+- Image format: JPEG
+- Tissue types: Lung and colon.
+- Classification: 5 classes.
+
+| **Class** | **Meaning** |
+| :--- | :--- |
+| `colon_aca` | Colon Adenocarcinoma |
+| `colon_n` | Benign Colon Tissue |
+| `lung_aca` | Lung Adenocarcinoma |
+| `lung_n` | Benign Lung Tissue |
+| `lung_scc` | Lung Squamous Cell Carcinoma |
+
+## Direct Comparison
+
+| Feature | MHIST | LC25000 |
+| :--- | :--- | :--- |
+| **Total images** | 3,152 | 25,000 |
+| **Classes** | 2 | 5 |
+| **Image size** | 224×224 | 768×768 |
+| **Tissue** | Colon | Colon & Lung |
+| **Task** | Polyp classification | Cancer/tissue classification |
+| **Format** | PNG | JPEG |
+| **Class distribution** | Not equally balanced | 5,000 per class |
+
 ## Performance Comparison
 
 | Metric | Original Result (Paper — MHIST, 2-Class) | Our Simplified Run (LC25000, 5-Class) |
