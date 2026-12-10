@@ -68,6 +68,10 @@
 - **Best Validation Accuracy:** 98.12% (0.9812)
 - **Test Accuracy:** 96.38% (0.9638)
 
+![Colon](/Colon.png)
+
+![SJR](/SJR.png)
+
 ![Chart](/chart.png)
 
 ![Confusion matrix](/Confusionmatrix.png)
